@@ -5,3 +5,4 @@ The following are the learning resources and references that I used while bootst
 
 * [How to make a React app work with a ExpressJS node back end](https://www.freecodecamp.org/news/how-to-make-create-react-app-work-with-a-node-backend-api-7c5c48acb1b0/)
 * [Fetch Docs](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch)
+* [Web Sockets Tutorial](https://blog.logrocket.com/websockets-tutorial-how-to-go-real-time-with-node-and-react-8e4693fbf843/)
