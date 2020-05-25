@@ -12,4 +12,5 @@ The following are the learning resources and references that I used while bootst
 * [Web Sockets Tutorial](https://blog.logrocket.com/websockets-tutorial-how-to-go-real-time-with-node-and-react-8e4693fbf843/)
 
 ## GCP
-[Google App Engine Node Docs](https://cloud.google.com/appengine/docs/standard/nodejs)
+* [Google App Engine Node Docs](https://cloud.google.com/appengine/docs/standard/nodejs)
+* [Authentication](https://cloud.google.com/docs/authentication#projects_and_resources)
