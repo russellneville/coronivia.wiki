@@ -13,4 +13,5 @@ The following are the learning resources and references that I used while bootst
 
 ## GCP
 * [Google App Engine Node Docs](https://cloud.google.com/appengine/docs/standard/nodejs)
+* [App Engine Node Quickstart](https://cloud.google.com/appengine/docs/standard/nodejs/quickstart)
 * [Authentication](https://cloud.google.com/docs/authentication#projects_and_resources)
