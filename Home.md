@@ -5,8 +5,10 @@ We'll try to be light on producing immediately-out-of-date artifacts. However, a
 ![](https://github.com/coolcoastcat/coronivia/blob/master/docs/coronivia.png)
 
 ### API
-`/api/create-game`
-
+    /api/create-game
+    @param: req.params.amount  optional The number of questions to retrieve per round.  Defaults to 10 if not specified.
+    @param: req.params.rounds optional The number of rounds for which to receive questions. Defaults to 1 if not specified.
+    @return: res.send sends JSON as a resonse to the call. No explicit return.
 
 `/api/add-player`
 
