@@ -3,7 +3,8 @@ The following are the learning resources and references that I used while bootst
 ## React
 * [React Tutorial: Intro to React](https://reactjs.org/tutorial/tutorial.html)
 * [React Tutorial: How to Build Flexible Button Components in React](https://www.youtube.com/watch?v=JfNjGLGaxR4) - Really Good!
-* [How To Fetch in React](https://www.robinwieruch.de/react-fetching-data)
+* [How To Fetch in React](https://www.robinwieruch.de/react-fetching-data) - Excellent
+* [Programmatically navigate with React Router](https://tylermcginnis.com/react-router-programmatically-navigate/)
 
 ## ExpressJS and Back End
 * [How to make a React app work with a ExpressJS node back end](https://www.freecodecamp.org/news/how-to-make-create-react-app-work-with-a-node-backend-api-7c5c48acb1b0/)
