@@ -2,6 +2,7 @@ The following are the learning resources and references that I used while bootst
 
 ## React
 * [React Tutorial: Intro to React](https://reactjs.org/tutorial/tutorial.html)
+    * [React Tutorial: Lifting State Up](https://reactjs.org/docs/lifting-state-up.html) - Important!
 * [React Tutorial: How to Build Flexible Button Components in React](https://www.youtube.com/watch?v=JfNjGLGaxR4) - Really Good!
 * [How To Fetch in React](https://www.robinwieruch.de/react-fetching-data) - Excellent
 * [Programmatically navigate with React Router](https://tylermcginnis.com/react-router-programmatically-navigate/)
