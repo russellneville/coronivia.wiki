@@ -6,6 +6,7 @@ The following are the learning resources and references that I used while bootst
 * [React Tutorial: How to Build Flexible Button Components in React](https://www.youtube.com/watch?v=JfNjGLGaxR4) - Really Good!
 * [How To Fetch in React](https://www.robinwieruch.de/react-fetching-data) - Excellent
 * [Programmatically navigate with React Router](https://tylermcginnis.com/react-router-programmatically-navigate/)
+* [Force a child to update](https://www.freecodecamp.org/news/react-changing-state-of-child-component-from-parent-8ab547436271/)
 
 ## ExpressJS and Back End
 * [How to make a React app work with a ExpressJS node back end](https://www.freecodecamp.org/news/how-to-make-create-react-app-work-with-a-node-backend-api-7c5c48acb1b0/)
@@ -16,6 +17,7 @@ The following are the learning resources and references that I used while bootst
 * [Web Sockets Tutorial](https://blog.logrocket.com/websockets-tutorial-how-to-go-real-time-with-node-and-react-8e4693fbf843/)
 * [Socket.io Tutorial](https://www.valentinog.com/blog/socket-react/)
 * [Socket.io](https://socket.io/)
+* [Socket clock example]{https://www.valentinog.com/blog/socket-react/}
 
 ## GCP
 * [Google App Engine Node Docs](https://cloud.google.com/appengine/docs/standard/nodejs)
