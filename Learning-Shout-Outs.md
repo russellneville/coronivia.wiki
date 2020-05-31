@@ -17,8 +17,8 @@ The following are the learning resources and references that I used while bootst
 * [Web Sockets Tutorial](https://blog.logrocket.com/websockets-tutorial-how-to-go-real-time-with-node-and-react-8e4693fbf843/)
 * [Socket.io Tutorial](https://www.valentinog.com/blog/socket-react/)
 * [Socket.io](https://socket.io/)
-* [Socket clock example]{https://www.valentinog.com/blog/socket-react/}
-* [Socket.io server example)[https://github.com/luciopaiva/socketio-with-express]
+* [Socket clock example](https://www.valentinog.com/blog/socket-react/)
+* [Socket.io server example](https://github.com/luciopaiva/socketio-with-express)
 
 ## GCP
 * [Google App Engine Node Docs](https://cloud.google.com/appengine/docs/standard/nodejs)
