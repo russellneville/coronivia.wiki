@@ -18,6 +18,7 @@ The following are the learning resources and references that I used while bootst
 * [Socket.io Tutorial](https://www.valentinog.com/blog/socket-react/)
 * [Socket.io](https://socket.io/)
 * [Socket clock example]{https://www.valentinog.com/blog/socket-react/}
+* [Socket.io server example)[https://github.com/luciopaiva/socketio-with-express]
 
 ## GCP
 * [Google App Engine Node Docs](https://cloud.google.com/appengine/docs/standard/nodejs)
