@@ -6,6 +6,7 @@ The following are the learning resources and references that I used while bootst
 * [React Tutorial: How to Build Flexible Button Components in React](https://www.youtube.com/watch?v=JfNjGLGaxR4) - Really Good!
 * [How To Fetch in React](https://www.robinwieruch.de/react-fetching-data) - Excellent
 * [Programmatically navigate with React Router](https://tylermcginnis.com/react-router-programmatically-navigate/)
+*[Query Strings with React Router](https://spin.atomicobject.com/2019/10/01/a-quick-start-guide-to-query-strings-with-react-router/)
 * [Force a child to update](https://www.freecodecamp.org/news/react-changing-state-of-child-component-from-parent-8ab547436271/)
 
 ## ExpressJS and Back End
