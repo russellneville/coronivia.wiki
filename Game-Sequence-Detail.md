@@ -12,17 +12,24 @@ The following is the bare bones sequence. Validation steps are skipped for brevi
 
 1. The entire sequence is initiated by the Owner's Game client issuing a `start-game` event. 
 1. The server creates a timer with a 5 second countdown, emitting a `countdown` event and announcing the game is about to start
--1. Each second, a `countdown` event is emitted, displaying the countdown to users
+1. Each second, a `countdown` event is emitted, displaying the countdown to users
 1. On timer expiration, the callback invokes the GameRoom.startRound() method.
-1. startRound() calls getRound() to get the Round number and questions. 
+1. startRound() calls getNextRound(), if hasMoreRounds(), to get the Round number and questions. 
 1. startRound()  creates a timer to display the Round number, emitting a `timer` event. In this case, Round 1 for 3 seconds, and no countdown timer displayed.
 1. On timer expiration, the callback invokes the GameRoom.sendRoundQuestion()
 1. sendRoundQuestion() calls getNextQuestion() if Round hasMoreQuestions() on the GameRoom.currentRound()
 1. sendRoundQuestion() emits a `question` event to send the question
 1. sendRoundQuestion() creates a timer for 15 seconds, emitting a `countdown` event with the current seconds
 1. Each second, a `countdown` event is emitted, displaying the countdown to Players
-1. Players answer questions, emitting, `answer` events
+1. Players answer questions, emitting, `answer` events.
+1. The server scores the answers and increments the Player objects scores, if warranted. Players who failed to answer by countdown expiration receive 0 points.
 1. On countdown expiration, Game.sendRoundQuestion() is called. 
-1. If Round hasMoreQuestions() is false, Game.endRound() is called, otherwise, the previous 5 steps are repeated. 
+1. If Round hasMoreQuestions() is false, Game.endRound() is called, otherwise, the previous 5 steps are repeated until no more questions remain and endRound() is called.
+1. endRound() emits a `player-change` event, sending player and score updates.
+1. endRound() emits a `show-scores` event, causing the scores to be displayed for the Round
+1. endRound() calls startRound() and the round cycle begins again.
+1. if GameRoom.hasMoreRounds() is false, startRound() invokes GameRoom.endGame()
+1. endGame() emits a `game-ended` event. The Player with the highest score is highlighted as the winner
+
 
 
