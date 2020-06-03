@@ -9,10 +9,10 @@ The general game state management proceeds as follows.  A timer is started and b
 
 ## Details
 The following is the bare bones sequence. Validation steps are skipped for brevity. As stated above, check the  [source](https://github.com/coolcoastcat/coronivia/blob/master/coronivia-server.js) for every detail.
-1 The entire sequence is initiated by the Owner's Game client issuing a `start-game` event. 
-1 The server creates a timer with a 5 second countdown announcing the game is about to start
-1 On timer expiration, the callback invokes the GameRoom.startRound() method.
-1 startRound() calls getRound() and passes the 
-1 This method creates a timer to display the Round number. In this case, Round 1 for 3 seconds, but no countdown timer displayed.
-* On timer expiration, 
+1. The entire sequence is initiated by the Owner's Game client issuing a `start-game` event. 
+1. The server creates a timer with a 5 second countdown announcing the game is about to start
+1. On timer expiration, the callback invokes the GameRoom.startRound() method.
+1. startRound() calls getRound() and passes the 
+1. This method creates a timer to display the Round number. In this case, Round 1 for 3 seconds, but no countdown timer displayed.
+1. On timer expiration, 
 
