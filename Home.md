@@ -7,6 +7,7 @@ We'll try to be light on producing immediately-out-of-date artifacts. However, a
 ### API
 
 While the following still exists as of v0.0.2, it has been deprecated by a socket.io event implementation.
+
     /api/create-game
     Initializes a new game.
     @param: req.params.amount  optional The number of questions to retrieve per round.  Defaults to 10 if not specified.
