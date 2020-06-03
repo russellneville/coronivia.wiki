@@ -16,8 +16,9 @@ The following is the bare bones sequence. Validation steps are skipped for brevi
 1. On timer expiration, the callback invokes the GameRoom.startRound() method.
 1. startRound() calls getNextRound(), if hasMoreRounds(), to get the Round number and questions. 
 1. startRound()  creates a timer to display the Round number, emitting a `timer` event. In this case, Round 1 for 3 seconds, and no countdown timer displayed.
-1. On timer expiration, the callback invokes the GameRoom.sendRoundQuestion()
-1. sendRoundQuestion() calls getNextQuestion() if Round hasMoreQuestions() on the GameRoom.currentRound()
+1. On timer expiration, the callback invokes the Round.start()
+1. Round.start() calls getNextQuestion() if Round hasMoreQuestions() on the GameRoom.currentRound() which returns a Question. 
+1. Round.start() calls Round.sendRoundQuestion(Question) 
 1. sendRoundQuestion() emits a `question` event to send the question
 1. sendRoundQuestion() creates a timer for 15 seconds, emitting a `countdown` event with the current seconds
 1. Each second, a `countdown` event is emitted, displaying the countdown to Players
