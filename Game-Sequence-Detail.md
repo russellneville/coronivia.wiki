@@ -5,8 +5,14 @@ The chosen architecture assumes that the server side will be in charge of **ever
 
 The general game state management proceeds as follows.  A timer is started and broadcast to the clients. At the end of the timer, a callback function is invoked, which kicks off the next step in the game.  This is rinsed and repeated until the end game is reached, the game is cancelled, or all players have disconnected. 
 
-CAVEAT: As with all documentation, this will likely be out-of-date moments after it's saved.  Check the source of the [coronivia-server.js](https://github.com/coolcoastcat/coronivia/blob/master/coronivia-server.js) for the actual implementation.
+**CAVEAT:** As with all documentation, this will likely be out-of-date moments after it's saved.  Check the source of the [coronivia-server.js](https://github.com/coolcoastcat/coronivia/blob/master/coronivia-server.js) for the actual implementation.
 
 ## Details
-The entire sequence is initiated by the Owner's Game client issuing a `start-game` event. 
+The following is the bare bones sequence. Validation steps are skipped for brevity. As stated above, check the  [source](https://github.com/coolcoastcat/coronivia/blob/master/coronivia-server.js) for every detail.
+1 The entire sequence is initiated by the Owner's Game client issuing a `start-game` event. 
+1 The server creates a timer with a 5 second countdown announcing the game is about to start
+1 On timer expiration, the callback invokes the GameRoom.startRound() method.
+1 startRound() calls getRound() and passes the 
+1 This method creates a timer to display the Round number. In this case, Round 1 for 3 seconds, but no countdown timer displayed.
+* On timer expiration, 
 
