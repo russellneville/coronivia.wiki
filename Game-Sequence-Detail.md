@@ -8,11 +8,21 @@ The general game state management proceeds as follows.  A timer is started and b
 **CAVEAT:** As with all documentation, this will likely be out-of-date moments after it's saved.  Check the source of the [coronivia-server.js](https://github.com/coolcoastcat/coronivia/blob/master/coronivia-server.js) for the actual implementation.
 
 ## Details
-The following is the bare bones sequence. Validation steps are skipped for brevity. As stated above, check the  [source](https://github.com/coolcoastcat/coronivia/blob/master/coronivia-server.js) for every detail.
+The following is the bare bones sequence. Validation steps are skipped for brevity. As stated above, check the  [source](https://github.com/coolcoastcat/coronivia/blob/master/coronivia-server.js) for every detail.  Each event below is issued to all Players in the room.
+
 1. The entire sequence is initiated by the Owner's Game client issuing a `start-game` event. 
-1. The server creates a timer with a 5 second countdown announcing the game is about to start
+1. The server creates a timer with a 5 second countdown, emitting a `countdown` event and announcing the game is about to start
+1. Each second, a `countdown` event is emitted, displaying the countdown to users
 1. On timer expiration, the callback invokes the GameRoom.startRound() method.
-1. startRound() calls getRound() and passes the 
-1. This method creates a timer to display the Round number. In this case, Round 1 for 3 seconds, but no countdown timer displayed.
-1. On timer expiration, 
+1. startRound() calls getRound() to get the Round number and questions. 
+1. startRound()  creates a timer to display the Round number, emitting a `timer` event. In this case, Round 1 for 3 seconds, and no countdown timer displayed.
+1. On timer expiration, the callback invokes the GameRoom.sendRoundQuestion()
+1. sendRoundQuestion() calls getNextQuestion() if Round hasMoreQuestions() on the GameRoom.currentRound()
+1. sendRoundQuestion() emits a `question` event to send the question
+1. sendRoundQuestion() creates a timer for 15 seconds, emitting a `countdown` event with the current seconds
+1. Each second, a `countdown` event is emitted, displaying the countdown to Players
+1. Players answer questions, emitting, `answer` events
+1. On countdown expiration, Game.sendRoundQuestion() is called. 
+1. If Round hasMoreQuestions() is false, Game.endRound() is called, otherwise, the previous 5 steps are repeated. 
+
 
