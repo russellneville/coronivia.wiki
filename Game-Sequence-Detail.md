@@ -26,8 +26,7 @@ The following is the bare bones sequence. Validation steps are skipped for brevi
 1. The server scores the answers and increments the Player objects scores, if warranted. Players who failed to answer by countdown expiration receive 0 points.
 1. On countdown expiration, Game.playRound() is called. 
 1. If Round hasMoreQuestions() is false, Game.endRound() is called, otherwise, the previous 5 steps are repeated until no more questions remain and endRound() is called.
-1. endRound() emits a `player-change` event, sending player and score updates.
-1. endRound() emits a `show-scores` event, causing the scores to be displayed for the Round
+1. endRound() emits a `round-end` event, sending player and score updates.
 1. endRound() calls startRound() and the round cycle begins again.
 1. if GameRoom.hasMoreRounds() is false, startRound() invokes GameRoom.endGame()
 1. endGame() emits a `game-ended` event. The Player with the highest score is highlighted as the winner
