@@ -29,7 +29,7 @@ The following is the bare bones sequence. Validation steps are skipped for brevi
 1. endRound() emits a `round-end` event, sending player and score updates.
 1. endRound() calls startRound() and the round cycle begins again.
 1. if GameRoom.hasMoreRounds() is false, startRound() invokes GameRoom.endGame()
-1. endGame() emits a `game-ended` event. The Player with the highest score is highlighted as the winner
+1. endGame() emits a `game-ended` event along with an array of winners, one or more. The Player or Players with the highest score are highlighted as the winner.
 
 
 
