@@ -1,0 +1,10 @@
+
+The Coronivia project uses Google's app engine for hosting. See [App Engine Node Quickstart
+](https://cloud.google.com/appengine/docs/standard/nodejs/quickstart) and [Google App Engine Node Docs](https://cloud.google.com/appengine/docs/standard/nodejs) to configure your app engine environment. 
+
+Coronivia.com has been configured to support a beta site and a production site. The deployment destination is governed by setting the service target parameter in the app.yaml file. The default service is the production instance.  Changing the service parameter to `beta` causes the code to be deployed to a separate service.  This could be any arbitrary name desired such as `test`, `dev`, `alpha`, etc.
+
+in `client/src/components/config.js` there is a flag `IS_BETA` which governs to which backend server the client will connect. There are three configurations for local development, beta and production:
+* PROD_SERVER_URI: "https://coronivia.com",
+* BETA_SERVER_URI: "https://beta-dot-coronivia-280216.wm.r.appspot.com/",
+* DEV_SERVER_URI: "http://localhost:5000",
