@@ -1,4 +1,4 @@
-
+## APP Engine Config 
 The Coronivia project uses Google's app engine for hosting. See [App Engine Node Quickstart
 ](https://cloud.google.com/appengine/docs/standard/nodejs/quickstart) and [Google App Engine Node Docs](https://cloud.google.com/appengine/docs/standard/nodejs) to configure your app engine environment. 
 
@@ -16,3 +16,6 @@ App engine also requires a routing configuration to instruct where to route the 
   - url: "beta.coronivia.com/*"
     service: beta
 ```
+
+## DNS Config
+The domain is currently hosted on Google Domains and the Custom resource records configuration is configured as follows:
