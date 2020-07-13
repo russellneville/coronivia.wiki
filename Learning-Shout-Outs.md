@@ -25,6 +25,7 @@ The following are the learning resources and references that I used while bootst
 * [Google App Engine Node Docs](https://cloud.google.com/appengine/docs/standard/nodejs)
 * [App Engine Node Quickstart](https://cloud.google.com/appengine/docs/standard/nodejs/quickstart)
 * [Authentication](https://cloud.google.com/docs/authentication#projects_and_resources)
+* [Google App Engine: Using subdomains](https://www.murrayc.com/permalink/2017/10/15/google-app-engine-using-subdomains/)
 
 ## Trivia Databases
 * [jservice.io](https://jservice.io/)
