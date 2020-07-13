@@ -17,6 +17,9 @@ App engine also requires a routing configuration to instruct where to route the 
     service: beta
 ```
 
+In the App Engine console -> Settings -> Custom domains, coronivia.com and beta.coronivia.com were added with the following resulting configuration:
+![](https://raw.githubusercontent.com/coolcoastcat/coronivia/master/docs/app-engine-custom-domains.png)
+
 ## DNS Config
 The domain is currently hosted on Google Domains and the Custom resource records configuration is configured as follows:
 ![](https://github.com/coolcoastcat/coronivia/blob/master/docs/dns-config.png)
