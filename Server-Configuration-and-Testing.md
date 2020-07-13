@@ -19,3 +19,4 @@ App engine also requires a routing configuration to instruct where to route the 
 
 ## DNS Config
 The domain is currently hosted on Google Domains and the Custom resource records configuration is configured as follows:
+![](https://github.com/coolcoastcat/coronivia/blob/master/docs/dns-config.png)
