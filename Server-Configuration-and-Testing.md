@@ -9,4 +9,10 @@ In `client/src/components/config.js` there is a flag `IS_BETA` which governs to 
 The three parameters in config.js for URIs are: 
 * PROD_SERVER_URI: "https://coronivia.com",
 * BETA_SERVER_URI: "https://beta-dot-coronivia-280216.wm.r.appspot.com/",
-* DEV_SERVER_URI: "http://localhost:5000",
+* DEV_SERVER_URI: "http://localhost:5000"
+
+App engine also requires a routing configuration to instruct where to route the beta.cornivia.com requests for the managed security context. This is accomplished through a dispatch.yaml file which has the following config:
+```dispatch:
+  - url: "beta.coronivia.com/*"
+    service: beta
+```
