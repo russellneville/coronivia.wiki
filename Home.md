@@ -12,6 +12,7 @@ The client / server API is built on socket.io and consists of a persistent conne
 ### Client Emitted Events
 
 **JoinGame.jsx**
+
     Event: 'join' Data: player name, roomname, playerID
 
 ### Server Emitted Events
